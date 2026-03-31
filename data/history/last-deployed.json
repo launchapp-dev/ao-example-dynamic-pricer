@@ -1,0 +1,26 @@
+{
+  "deployed_at": "2026-03-29T06:00:00Z",
+  "description": "Current production prices — baseline for rollback",
+  "prices": [
+    {"product_id": "ELEC-001", "price": 149.99},
+    {"product_id": "ELEC-002", "price": 34.99},
+    {"product_id": "ELEC-003", "price": 89.99},
+    {"product_id": "ELEC-004", "price": 119.99},
+    {"product_id": "ELEC-005", "price": 49.99},
+    {"product_id": "APRL-001", "price": 44.99},
+    {"product_id": "APRL-002", "price": 89.99},
+    {"product_id": "APRL-003", "price": 199.99},
+    {"product_id": "APRL-004", "price": 24.99},
+    {"product_id": "APRL-005", "price": 64.99},
+    {"product_id": "HOME-001", "price": 39.99},
+    {"product_id": "HOME-002", "price": 29.99},
+    {"product_id": "HOME-003", "price": 74.99},
+    {"product_id": "HOME-004", "price": 54.99},
+    {"product_id": "HOME-005", "price": 19.99},
+    {"product_id": "ACCS-001", "price": 59.99},
+    {"product_id": "ACCS-002", "price": 44.99},
+    {"product_id": "ACCS-003", "price": 22.99},
+    {"product_id": "ACCS-004", "price": 34.99},
+    {"product_id": "ACCS-005", "price": 14.99}
+  ]
+}

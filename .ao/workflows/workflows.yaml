@@ -1,0 +1,44 @@
+default_workflow_ref: daily-optimization
+
+workflows:
+  - id: daily-optimization
+    name: "Daily Price Optimization"
+    description: "Full optimization cycle: scrape competitors, analyze market, compute elasticity, optimize prices, A/B test, evaluate, deploy or rollback"
+    phases:
+      - scrape-competitors
+      - analyze-market
+      - compute-elasticity
+      - optimize-prices
+      - design-ab-test
+      - simulate-test
+      - evaluate-results:
+          on_verdict:
+            extend-test:
+              target: design-ab-test
+            rollback:
+              target: rollback-prices
+          max_rework_attempts: 2
+      - deploy-prices
+      - generate-report
+    post_success:
+      merge:
+        strategy: squash
+        target_branch: main
+        create_pr: true
+        auto_merge: true
+        cleanup_worktree: true
+
+  - id: competitor-monitor
+    name: "Competitor Price Monitor"
+    description: "Quick competitor check — scrape prices, analyze market positioning, generate report"
+    phases:
+      - scrape-competitors
+      - analyze-market
+      - generate-report
+    post_success:
+      merge:
+        strategy: squash
+        target_branch: main
+        create_pr: true
+        auto_merge: true
+        cleanup_worktree: true

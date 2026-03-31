@@ -1,0 +1,38 @@
+decision_thresholds:
+  # Verdict: deploy-winner
+  # Requirements: all must be satisfied
+  deploy_winner:
+    max_p_value: 0.05              # Statistical significance
+    min_revenue_lift_pct: 1.0      # Practical significance — at least 1% lift
+    max_guardrail_violation_pct: 0 # No guardrail violations allowed
+    effect_direction: positive     # Must be a revenue increase
+
+  # Verdict: extend-test
+  # Either condition sufficient
+  extend_test:
+    p_value_range:
+      min: 0.05
+      max: 0.15                    # Promising but not significant — needs more data
+    revenue_lift_range:
+      min_pct: 0.5
+      max_pct: 1.0                 # Small positive effect — worth more data
+
+  # Verdict: rollback
+  # Any condition sufficient to trigger rollback
+  rollback:
+    negative_lift: true            # Any negative revenue per visitor vs control
+    guardrail_violation_threshold_pct: 2.0  # Guardrail exceeded by > 2%
+    statistically_significant_negative: true  # p < 0.05 AND negative effect
+
+  # Portfolio-level decision rules
+  # Applied after per-product decisions to determine overall workflow verdict
+  portfolio:
+    # If >= 60% of tested products are deploy-winners: overall = deploy-winner
+    deploy_winner_majority_threshold: 0.60
+    # If >= 30% of products need rollback: overall = rollback (conservative)
+    rollback_trigger_threshold: 0.30
+    # Else: extend-test (more data needed)
+
+  # Revenue materiality threshold
+  # Changes below this projected impact are treated as neutral
+  min_material_revenue_impact_pct: 0.1

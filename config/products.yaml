@@ -1,0 +1,184 @@
+products:
+  # Electronics
+  - id: ELEC-001
+    name: "Wireless Noise-Cancelling Headphones"
+    category: electronics
+    current_price: 149.99
+    cost: 52.00
+    min_margin: 0.10
+    brand_tier: standard
+    avg_monthly_units: 320
+
+  - id: ELEC-002
+    name: "USB-C Fast Charger 65W"
+    category: electronics
+    current_price: 34.99
+    cost: 9.50
+    min_margin: 0.10
+    brand_tier: value
+    avg_monthly_units: 890
+
+  - id: ELEC-003
+    name: "4K Webcam Pro"
+    category: electronics
+    current_price: 89.99
+    cost: 31.00
+    min_margin: 0.10
+    brand_tier: standard
+    avg_monthly_units: 210
+
+  - id: ELEC-004
+    name: "Mechanical Keyboard TKL"
+    category: electronics
+    current_price: 119.99
+    cost: 42.00
+    min_margin: 0.10
+    brand_tier: premium
+    avg_monthly_units: 145
+
+  - id: ELEC-005
+    name: "Smart LED Desk Lamp"
+    category: electronics
+    current_price: 49.99
+    cost: 14.00
+    min_margin: 0.10
+    brand_tier: standard
+    avg_monthly_units: 430
+
+  # Apparel
+  - id: APRL-001
+    name: "Performance Running Shorts"
+    category: apparel
+    current_price: 44.99
+    cost: 11.00
+    min_margin: 0.10
+    brand_tier: standard
+    avg_monthly_units: 560
+
+  - id: APRL-002
+    name: "Merino Wool Base Layer"
+    category: apparel
+    current_price: 89.99
+    cost: 28.00
+    min_margin: 0.10
+    brand_tier: premium
+    avg_monthly_units: 180
+
+  - id: APRL-003
+    name: "Waterproof Trail Jacket"
+    category: apparel
+    current_price: 199.99
+    cost: 68.00
+    min_margin: 0.10
+    brand_tier: premium
+    avg_monthly_units: 95
+
+  - id: APRL-004
+    name: "Compression Crew Socks (3-pack)"
+    category: apparel
+    current_price: 24.99
+    cost: 6.50
+    min_margin: 0.10
+    brand_tier: value
+    avg_monthly_units: 740
+
+  - id: APRL-005
+    name: "Athletic Hoodie Fleece"
+    category: apparel
+    current_price: 64.99
+    cost: 20.00
+    min_margin: 0.10
+    brand_tier: standard
+    avg_monthly_units: 310
+
+  # Home
+  - id: HOME-001
+    name: "Bamboo Cutting Board Set"
+    category: home
+    current_price: 39.99
+    cost: 11.00
+    min_margin: 0.10
+    brand_tier: standard
+    avg_monthly_units: 480
+
+  - id: HOME-002
+    name: "Stainless Steel Water Bottle 32oz"
+    category: home
+    current_price: 29.99
+    cost: 8.00
+    min_margin: 0.10
+    brand_tier: value
+    avg_monthly_units: 820
+
+  - id: HOME-003
+    name: "Cast Iron Skillet 12\""
+    category: home
+    current_price: 74.99
+    cost: 24.00
+    min_margin: 0.10
+    brand_tier: premium
+    avg_monthly_units: 220
+
+  - id: HOME-004
+    name: "Memory Foam Pillow"
+    category: home
+    current_price: 54.99
+    cost: 16.00
+    min_margin: 0.10
+    brand_tier: standard
+    avg_monthly_units: 390
+
+  - id: HOME-005
+    name: "Electric Milk Frother"
+    category: home
+    current_price: 19.99
+    cost: 5.50
+    min_margin: 0.10
+    brand_tier: value
+    avg_monthly_units: 650
+
+  # Accessories
+  - id: ACCS-001
+    name: "Leather Minimalist Wallet"
+    category: accessories
+    current_price: 59.99
+    cost: 16.00
+    min_margin: 0.10
+    brand_tier: premium
+    avg_monthly_units: 270
+
+  - id: ACCS-002
+    name: "Adjustable Laptop Stand"
+    category: accessories
+    current_price: 44.99
+    cost: 13.00
+    min_margin: 0.10
+    brand_tier: standard
+    avg_monthly_units: 340
+
+  - id: ACCS-003
+    name: "Phone Mount Car Universal"
+    category: accessories
+    current_price: 22.99
+    cost: 5.00
+    min_margin: 0.10
+    brand_tier: value
+    avg_monthly_units: 610
+
+  - id: ACCS-004
+    name: "Packing Cubes Set of 6"
+    category: accessories
+    current_price: 34.99
+    cost: 9.00
+    min_margin: 0.10
+    brand_tier: standard
+    avg_monthly_units: 420
+
+  - id: ACCS-005
+    name: "Silicone Cable Organizers (10-pack)"
+    category: accessories
+    current_price: 14.99
+    cost: 3.00
+    min_margin: 0.10
+    brand_tier: value
+    avg_monthly_units: 890

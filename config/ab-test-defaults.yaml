@@ -1,0 +1,57 @@
+ab_test_defaults:
+  # Default traffic split (control / variant)
+  default_traffic_split:
+    control_pct: 50
+    variant_pct: 50
+
+  # High-risk traffic split (for large price changes > 10%)
+  high_risk_traffic_split:
+    control_pct: 70
+    variant_pct: 30
+
+  # Statistical parameters
+  significance_level: 0.05        # alpha — reject null hypothesis below this p-value
+  statistical_power: 0.80         # 1 - beta — probability of detecting a true effect
+  minimum_detectable_effect: 0.02 # Minimum lift worth detecting (2% revenue per visitor)
+
+  # Test duration constraints
+  min_duration_days: 3
+  max_duration_days: 14
+  # Default when traffic volume is unknown
+  default_duration_days: 7
+
+  # Sample size calculation
+  # Override with traffic-based calculation per product
+  default_min_sample_size_per_variant: 1000
+
+  # Primary metric
+  primary_metric: revenue_per_visitor
+
+  # Secondary metrics (tracked but not used for verdict)
+  secondary_metrics:
+    - conversion_rate
+    - average_order_value
+
+  # Guardrail metrics — test is flagged if variant exceeds these thresholds
+  guardrails:
+    cart_abandonment_rate:
+      max_increase_pct: 2.0       # Stop if variant abandonment rate is 2%+ above control
+    return_rate:
+      max_increase_pct: 2.0       # Stop if variant return rate is 2%+ above control
+    bounce_rate:
+      max_increase_pct: 5.0       # Warning threshold
+
+  # Risk tiers based on price change magnitude
+  risk_tiers:
+    low_risk:
+      max_change_pct: 5.0
+      traffic_split: default
+      duration_days: 5
+    medium_risk:
+      max_change_pct: 10.0
+      traffic_split: default
+      duration_days: 7
+    high_risk:
+      max_change_pct: 15.0
+      traffic_split: high_risk
+      duration_days: 10

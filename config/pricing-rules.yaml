@@ -1,0 +1,55 @@
+pricing_rules:
+  # Maximum single-day price change (percentage)
+  max_daily_change_pct: 15.0
+
+  # Minimum margin above cost (percentage)
+  # Price must be >= cost * (1 + min_margin_pct)
+  min_margin_pct: 10.0
+
+  # Brand tier rules
+  brand_tiers:
+    premium:
+      # Premium products must never be priced below the competitor average
+      never_below_competitor_avg: true
+      # Maximum discount from current price
+      max_discount_pct: 10.0
+      # Minimum premium above competitor avg (when above market)
+      min_premium_pct: 5.0
+
+    standard:
+      # Standard products can go slightly below competitor average
+      max_undercut_vs_avg_pct: 5.0
+      max_discount_pct: 15.0
+
+    value:
+      # Value products can aggressively undercut to drive volume
+      max_undercut_vs_avg_pct: 20.0
+      max_discount_pct: 15.0
+      # Value tier prioritizes volume — use elasticity-optimized pricing
+      prioritize_volume: true
+
+  # Category-specific rules
+  categories:
+    electronics:
+      # Electronics prices drop frequently — be more aggressive
+      allow_match_lowest_competitor: true
+
+    apparel:
+      # Seasonal pricing — allow larger swings during clearance periods
+      seasonal_max_discount_pct: 25.0
+
+    home:
+      # Home goods are sticky — conservative changes
+      max_daily_change_pct: 10.0
+
+    accessories:
+      # Accessories have high margin — optimize aggressively
+      target_margin_pct: 50.0
+
+  # Promotional override
+  promotional_override:
+    # When a product is flagged as promotional, relax constraints
+    enabled: false
+    max_discount_pct: 30.0
+    # Promotional period must be time-bounded
+    max_duration_days: 14

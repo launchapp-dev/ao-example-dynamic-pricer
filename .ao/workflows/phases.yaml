@@ -1,0 +1,113 @@
+phases:
+  scrape-competitors:
+    mode: command
+    command:
+      program: bash
+      args: ["-c", "bash scripts/scrape-competitors.sh"]
+      cwd_mode: task_root
+      timeout_secs: 60
+    capabilities:
+      writes_files: true
+
+  analyze-market:
+    mode: agent
+    agent: market-researcher
+    directive: |
+      Analyze the competitor price data in data/competitor-prices.json.
+      Read config/products.yaml for product catalog context.
+      Check data/history/ for historical pricing trends.
+      Write your market analysis to data/market-analysis.json.
+    capabilities:
+      writes_files: true
+
+  compute-elasticity:
+    mode: command
+    command:
+      program: bash
+      args: ["-c", "bash scripts/compute-elasticity.sh"]
+      cwd_mode: task_root
+      timeout_secs: 120
+    capabilities:
+      writes_files: true
+
+  optimize-prices:
+    mode: agent
+    agent: pricing-strategist
+    directive: |
+      Read data/market-analysis.json and data/elasticity-scores.json.
+      Read config/pricing-rules.yaml for constraints and config/products.yaml for cost data.
+      Use sequential-thinking to optimize prices for each product.
+      Write your recommendations to data/price-recommendations.json.
+    capabilities:
+      writes_files: true
+
+  design-ab-test:
+    mode: agent
+    agent: test-designer
+    directive: |
+      Read data/price-recommendations.json for proposed price changes.
+      Read config/ab-test-defaults.yaml for default test parameters.
+      Design A/B test configurations for each price change.
+      Write test configs to data/ab-test-config.json.
+    capabilities:
+      writes_files: true
+
+  simulate-test:
+    mode: command
+    command:
+      program: bash
+      args: ["-c", "bash scripts/simulate-test.sh"]
+      cwd_mode: task_root
+      timeout_secs: 120
+    capabilities:
+      writes_files: true
+
+  evaluate-results:
+    mode: agent
+    agent: revenue-analyst
+    directive: |
+      Read data/test-results.json for A/B test outcomes.
+      Read data/price-recommendations.json for original recommendations.
+      Read config/decision-thresholds.yaml for verdict thresholds.
+      Use sequential-thinking to evaluate each test and the aggregate portfolio.
+      Write detailed evaluation to data/evaluation-results.json.
+      Your LAST line of output MUST be a JSON verdict:
+      {"verdict": "deploy-winner|extend-test|rollback", "reasoning": "..."}
+    decision_contract:
+      required_fields: [verdict, reasoning]
+    capabilities:
+      writes_files: true
+
+  deploy-prices:
+    mode: command
+    command:
+      program: bash
+      args: ["-c", "bash scripts/deploy-prices.sh"]
+      cwd_mode: task_root
+      timeout_secs: 60
+    capabilities:
+      writes_files: true
+      mutates_state: true
+
+  rollback-prices:
+    mode: command
+    command:
+      program: bash
+      args: ["-c", "bash scripts/rollback-prices.sh"]
+      cwd_mode: task_root
+      timeout_secs: 60
+    capabilities:
+      writes_files: true
+      mutates_state: true
+
+  generate-report:
+    mode: agent
+    agent: pricing-reporter
+    directive: |
+      Read all data artifacts from data/ directory.
+      Read config/products.yaml for product details.
+      Compile a comprehensive pricing analytics report.
+      Write the report to reports/pricing-report-$(date +%Y-%m-%d).md.
+    capabilities:
+      writes_files: true
+      requires_commit: true

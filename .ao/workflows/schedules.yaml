@@ -1,0 +1,10 @@
+schedules:
+  - id: daily-optimization-schedule
+    cron: "0 6 * * *"
+    workflow_ref: daily-optimization
+    enabled: true
+
+  - id: competitor-monitor-schedule
+    cron: "0 */6 * * *"
+    workflow_ref: competitor-monitor
+    enabled: true

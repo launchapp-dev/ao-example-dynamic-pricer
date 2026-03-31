@@ -1,0 +1,773 @@
+{
+  "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+  "total_observations": 76,
+  "competitors": [
+    "BargainMart",
+    "PrimeGoods",
+    "LuxeShop",
+    "QuickBuy"
+  ],
+  "products_scraped": 20,
+  "observations": [
+    {
+      "product_id": "ELEC-001",
+      "competitor": "BargainMart",
+      "price": 143.43,
+      "currency": "USD",
+      "our_price": 149.99,
+      "price_vs_ours_pct": -4.37,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://bargainmart.example.com/p/elec-001"
+    },
+    {
+      "product_id": "ELEC-001",
+      "competitor": "PrimeGoods",
+      "price": 152.65,
+      "currency": "USD",
+      "our_price": 149.99,
+      "price_vs_ours_pct": 1.77,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://primegoods.example.com/p/elec-001"
+    },
+    {
+      "product_id": "ELEC-001",
+      "competitor": "LuxeShop",
+      "price": 175.4,
+      "currency": "USD",
+      "our_price": 149.99,
+      "price_vs_ours_pct": 16.94,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://luxeshop.example.com/p/elec-001"
+    },
+    {
+      "product_id": "ELEC-001",
+      "competitor": "QuickBuy",
+      "price": 157.77,
+      "currency": "USD",
+      "our_price": 149.99,
+      "price_vs_ours_pct": 5.19,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://quickbuy.example.com/p/elec-001"
+    },
+    {
+      "product_id": "ELEC-002",
+      "competitor": "BargainMart",
+      "price": 27.91,
+      "currency": "USD",
+      "our_price": 34.99,
+      "price_vs_ours_pct": -20.23,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://bargainmart.example.com/p/elec-002"
+    },
+    {
+      "product_id": "ELEC-002",
+      "competitor": "PrimeGoods",
+      "price": 35.99,
+      "currency": "USD",
+      "our_price": 34.99,
+      "price_vs_ours_pct": 2.86,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://primegoods.example.com/p/elec-002"
+    },
+    {
+      "product_id": "ELEC-002",
+      "competitor": "LuxeShop",
+      "price": 41.57,
+      "currency": "USD",
+      "our_price": 34.99,
+      "price_vs_ours_pct": 18.81,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://luxeshop.example.com/p/elec-002"
+    },
+    {
+      "product_id": "ELEC-002",
+      "competitor": "QuickBuy",
+      "price": 33.04,
+      "currency": "USD",
+      "our_price": 34.99,
+      "price_vs_ours_pct": -5.57,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://quickbuy.example.com/p/elec-002"
+    },
+    {
+      "product_id": "ELEC-003",
+      "competitor": "PrimeGoods",
+      "price": 88.51,
+      "currency": "USD",
+      "our_price": 89.99,
+      "price_vs_ours_pct": -1.64,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://primegoods.example.com/p/elec-003"
+    },
+    {
+      "product_id": "ELEC-003",
+      "competitor": "LuxeShop",
+      "price": 113.21,
+      "currency": "USD",
+      "our_price": 89.99,
+      "price_vs_ours_pct": 25.8,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://luxeshop.example.com/p/elec-003"
+    },
+    {
+      "product_id": "ELEC-003",
+      "competitor": "QuickBuy",
+      "price": 81.31,
+      "currency": "USD",
+      "our_price": 89.99,
+      "price_vs_ours_pct": -9.65,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://quickbuy.example.com/p/elec-003"
+    },
+    {
+      "product_id": "ELEC-004",
+      "competitor": "BargainMart",
+      "price": 118.17,
+      "currency": "USD",
+      "our_price": 119.99,
+      "price_vs_ours_pct": -1.52,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://bargainmart.example.com/p/elec-004"
+    },
+    {
+      "product_id": "ELEC-004",
+      "competitor": "PrimeGoods",
+      "price": 125.12,
+      "currency": "USD",
+      "our_price": 119.99,
+      "price_vs_ours_pct": 4.28,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://primegoods.example.com/p/elec-004"
+    },
+    {
+      "product_id": "ELEC-004",
+      "competitor": "LuxeShop",
+      "price": 155.44,
+      "currency": "USD",
+      "our_price": 119.99,
+      "price_vs_ours_pct": 29.54,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://luxeshop.example.com/p/elec-004"
+    },
+    {
+      "product_id": "ELEC-004",
+      "competitor": "QuickBuy",
+      "price": 133.05,
+      "currency": "USD",
+      "our_price": 119.99,
+      "price_vs_ours_pct": 10.88,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://quickbuy.example.com/p/elec-004"
+    },
+    {
+      "product_id": "ELEC-005",
+      "competitor": "BargainMart",
+      "price": 42.3,
+      "currency": "USD",
+      "our_price": 49.99,
+      "price_vs_ours_pct": -15.38,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://bargainmart.example.com/p/elec-005"
+    },
+    {
+      "product_id": "ELEC-005",
+      "competitor": "PrimeGoods",
+      "price": 53.11,
+      "currency": "USD",
+      "our_price": 49.99,
+      "price_vs_ours_pct": 6.24,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://primegoods.example.com/p/elec-005"
+    },
+    {
+      "product_id": "ELEC-005",
+      "competitor": "LuxeShop",
+      "price": 68.69,
+      "currency": "USD",
+      "our_price": 49.99,
+      "price_vs_ours_pct": 37.41,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://luxeshop.example.com/p/elec-005"
+    },
+    {
+      "product_id": "ELEC-005",
+      "competitor": "QuickBuy",
+      "price": 35.01,
+      "currency": "USD",
+      "our_price": 49.99,
+      "price_vs_ours_pct": -29.97,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://quickbuy.example.com/p/elec-005"
+    },
+    {
+      "product_id": "APRL-001",
+      "competitor": "BargainMart",
+      "price": 44.68,
+      "currency": "USD",
+      "our_price": 44.99,
+      "price_vs_ours_pct": -0.69,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://bargainmart.example.com/p/aprl-001"
+    },
+    {
+      "product_id": "APRL-001",
+      "competitor": "PrimeGoods",
+      "price": 45.74,
+      "currency": "USD",
+      "our_price": 44.99,
+      "price_vs_ours_pct": 1.67,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://primegoods.example.com/p/aprl-001"
+    },
+    {
+      "product_id": "APRL-001",
+      "competitor": "LuxeShop",
+      "price": 52.05,
+      "currency": "USD",
+      "our_price": 44.99,
+      "price_vs_ours_pct": 15.69,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://luxeshop.example.com/p/aprl-001"
+    },
+    {
+      "product_id": "APRL-001",
+      "competitor": "QuickBuy",
+      "price": 51.24,
+      "currency": "USD",
+      "our_price": 44.99,
+      "price_vs_ours_pct": 13.89,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://quickbuy.example.com/p/aprl-001"
+    },
+    {
+      "product_id": "APRL-002",
+      "competitor": "BargainMart",
+      "price": 83.85,
+      "currency": "USD",
+      "our_price": 89.99,
+      "price_vs_ours_pct": -6.82,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://bargainmart.example.com/p/aprl-002"
+    },
+    {
+      "product_id": "APRL-002",
+      "competitor": "PrimeGoods",
+      "price": 91.0,
+      "currency": "USD",
+      "our_price": 89.99,
+      "price_vs_ours_pct": 1.12,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://primegoods.example.com/p/aprl-002"
+    },
+    {
+      "product_id": "APRL-002",
+      "competitor": "LuxeShop",
+      "price": 101.62,
+      "currency": "USD",
+      "our_price": 89.99,
+      "price_vs_ours_pct": 12.92,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://luxeshop.example.com/p/aprl-002"
+    },
+    {
+      "product_id": "APRL-002",
+      "competitor": "QuickBuy",
+      "price": 95.35,
+      "currency": "USD",
+      "our_price": 89.99,
+      "price_vs_ours_pct": 5.96,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://quickbuy.example.com/p/aprl-002"
+    },
+    {
+      "product_id": "APRL-003",
+      "competitor": "BargainMart",
+      "price": 186.89,
+      "currency": "USD",
+      "our_price": 199.99,
+      "price_vs_ours_pct": -6.55,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://bargainmart.example.com/p/aprl-003"
+    },
+    {
+      "product_id": "APRL-003",
+      "competitor": "PrimeGoods",
+      "price": 213.13,
+      "currency": "USD",
+      "our_price": 199.99,
+      "price_vs_ours_pct": 6.57,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://primegoods.example.com/p/aprl-003"
+    },
+    {
+      "product_id": "APRL-003",
+      "competitor": "LuxeShop",
+      "price": 229.67,
+      "currency": "USD",
+      "our_price": 199.99,
+      "price_vs_ours_pct": 14.84,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://luxeshop.example.com/p/aprl-003"
+    },
+    {
+      "product_id": "APRL-003",
+      "competitor": "QuickBuy",
+      "price": 209.62,
+      "currency": "USD",
+      "our_price": 199.99,
+      "price_vs_ours_pct": 4.82,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://quickbuy.example.com/p/aprl-003"
+    },
+    {
+      "product_id": "APRL-004",
+      "competitor": "BargainMart",
+      "price": 19.34,
+      "currency": "USD",
+      "our_price": 24.99,
+      "price_vs_ours_pct": -22.61,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://bargainmart.example.com/p/aprl-004"
+    },
+    {
+      "product_id": "APRL-004",
+      "competitor": "PrimeGoods",
+      "price": 25.28,
+      "currency": "USD",
+      "our_price": 24.99,
+      "price_vs_ours_pct": 1.16,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://primegoods.example.com/p/aprl-004"
+    },
+    {
+      "product_id": "APRL-004",
+      "competitor": "LuxeShop",
+      "price": 28.95,
+      "currency": "USD",
+      "our_price": 24.99,
+      "price_vs_ours_pct": 15.85,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://luxeshop.example.com/p/aprl-004"
+    },
+    {
+      "product_id": "APRL-004",
+      "competitor": "QuickBuy",
+      "price": 26.07,
+      "currency": "USD",
+      "our_price": 24.99,
+      "price_vs_ours_pct": 4.32,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://quickbuy.example.com/p/aprl-004"
+    },
+    {
+      "product_id": "APRL-005",
+      "competitor": "BargainMart",
+      "price": 58.7,
+      "currency": "USD",
+      "our_price": 64.99,
+      "price_vs_ours_pct": -9.68,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://bargainmart.example.com/p/aprl-005"
+    },
+    {
+      "product_id": "APRL-005",
+      "competitor": "PrimeGoods",
+      "price": 71.97,
+      "currency": "USD",
+      "our_price": 64.99,
+      "price_vs_ours_pct": 10.74,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://primegoods.example.com/p/aprl-005"
+    },
+    {
+      "product_id": "APRL-005",
+      "competitor": "LuxeShop",
+      "price": 82.39,
+      "currency": "USD",
+      "our_price": 64.99,
+      "price_vs_ours_pct": 26.77,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://luxeshop.example.com/p/aprl-005"
+    },
+    {
+      "product_id": "APRL-005",
+      "competitor": "QuickBuy",
+      "price": 64.84,
+      "currency": "USD",
+      "our_price": 64.99,
+      "price_vs_ours_pct": -0.23,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://quickbuy.example.com/p/aprl-005"
+    },
+    {
+      "product_id": "HOME-001",
+      "competitor": "BargainMart",
+      "price": 35.81,
+      "currency": "USD",
+      "our_price": 39.99,
+      "price_vs_ours_pct": -10.45,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://bargainmart.example.com/p/home-001"
+    },
+    {
+      "product_id": "HOME-001",
+      "competitor": "PrimeGoods",
+      "price": 39.39,
+      "currency": "USD",
+      "our_price": 39.99,
+      "price_vs_ours_pct": -1.5,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://primegoods.example.com/p/home-001"
+    },
+    {
+      "product_id": "HOME-001",
+      "competitor": "LuxeShop",
+      "price": 50.74,
+      "currency": "USD",
+      "our_price": 39.99,
+      "price_vs_ours_pct": 26.88,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://luxeshop.example.com/p/home-001"
+    },
+    {
+      "product_id": "HOME-002",
+      "competitor": "BargainMart",
+      "price": 24.07,
+      "currency": "USD",
+      "our_price": 29.99,
+      "price_vs_ours_pct": -19.74,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://bargainmart.example.com/p/home-002"
+    },
+    {
+      "product_id": "HOME-002",
+      "competitor": "PrimeGoods",
+      "price": 28.74,
+      "currency": "USD",
+      "our_price": 29.99,
+      "price_vs_ours_pct": -4.17,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://primegoods.example.com/p/home-002"
+    },
+    {
+      "product_id": "HOME-002",
+      "competitor": "LuxeShop",
+      "price": 31.12,
+      "currency": "USD",
+      "our_price": 29.99,
+      "price_vs_ours_pct": 3.77,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://luxeshop.example.com/p/home-002"
+    },
+    {
+      "product_id": "HOME-002",
+      "competitor": "QuickBuy",
+      "price": 24.77,
+      "currency": "USD",
+      "our_price": 29.99,
+      "price_vs_ours_pct": -17.41,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://quickbuy.example.com/p/home-002"
+    },
+    {
+      "product_id": "HOME-003",
+      "competitor": "BargainMart",
+      "price": 66.08,
+      "currency": "USD",
+      "our_price": 74.99,
+      "price_vs_ours_pct": -11.88,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://bargainmart.example.com/p/home-003"
+    },
+    {
+      "product_id": "HOME-003",
+      "competitor": "PrimeGoods",
+      "price": 75.32,
+      "currency": "USD",
+      "our_price": 74.99,
+      "price_vs_ours_pct": 0.44,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://primegoods.example.com/p/home-003"
+    },
+    {
+      "product_id": "HOME-003",
+      "competitor": "LuxeShop",
+      "price": 97.07,
+      "currency": "USD",
+      "our_price": 74.99,
+      "price_vs_ours_pct": 29.44,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://luxeshop.example.com/p/home-003"
+    },
+    {
+      "product_id": "HOME-003",
+      "competitor": "QuickBuy",
+      "price": 75.12,
+      "currency": "USD",
+      "our_price": 74.99,
+      "price_vs_ours_pct": 0.17,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://quickbuy.example.com/p/home-003"
+    },
+    {
+      "product_id": "HOME-004",
+      "competitor": "BargainMart",
+      "price": 45.22,
+      "currency": "USD",
+      "our_price": 54.99,
+      "price_vs_ours_pct": -17.77,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://bargainmart.example.com/p/home-004"
+    },
+    {
+      "product_id": "HOME-004",
+      "competitor": "LuxeShop",
+      "price": 63.24,
+      "currency": "USD",
+      "our_price": 54.99,
+      "price_vs_ours_pct": 15.0,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://luxeshop.example.com/p/home-004"
+    },
+    {
+      "product_id": "HOME-004",
+      "competitor": "QuickBuy",
+      "price": 51.79,
+      "currency": "USD",
+      "our_price": 54.99,
+      "price_vs_ours_pct": -5.82,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://quickbuy.example.com/p/home-004"
+    },
+    {
+      "product_id": "HOME-005",
+      "competitor": "BargainMart",
+      "price": 17.68,
+      "currency": "USD",
+      "our_price": 19.99,
+      "price_vs_ours_pct": -11.56,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://bargainmart.example.com/p/home-005"
+    },
+    {
+      "product_id": "HOME-005",
+      "competitor": "PrimeGoods",
+      "price": 20.15,
+      "currency": "USD",
+      "our_price": 19.99,
+      "price_vs_ours_pct": 0.8,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://primegoods.example.com/p/home-005"
+    },
+    {
+      "product_id": "HOME-005",
+      "competitor": "LuxeShop",
+      "price": 25.87,
+      "currency": "USD",
+      "our_price": 19.99,
+      "price_vs_ours_pct": 29.41,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://luxeshop.example.com/p/home-005"
+    },
+    {
+      "product_id": "HOME-005",
+      "competitor": "QuickBuy",
+      "price": 21.95,
+      "currency": "USD",
+      "our_price": 19.99,
+      "price_vs_ours_pct": 9.8,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://quickbuy.example.com/p/home-005"
+    },
+    {
+      "product_id": "ACCS-001",
+      "competitor": "BargainMart",
+      "price": 53.82,
+      "currency": "USD",
+      "our_price": 59.99,
+      "price_vs_ours_pct": -10.29,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://bargainmart.example.com/p/accs-001"
+    },
+    {
+      "product_id": "ACCS-001",
+      "competitor": "PrimeGoods",
+      "price": 57.75,
+      "currency": "USD",
+      "our_price": 59.99,
+      "price_vs_ours_pct": -3.73,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://primegoods.example.com/p/accs-001"
+    },
+    {
+      "product_id": "ACCS-001",
+      "competitor": "LuxeShop",
+      "price": 78.92,
+      "currency": "USD",
+      "our_price": 59.99,
+      "price_vs_ours_pct": 31.56,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://luxeshop.example.com/p/accs-001"
+    },
+    {
+      "product_id": "ACCS-001",
+      "competitor": "QuickBuy",
+      "price": 63.73,
+      "currency": "USD",
+      "our_price": 59.99,
+      "price_vs_ours_pct": 6.23,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://quickbuy.example.com/p/accs-001"
+    },
+    {
+      "product_id": "ACCS-002",
+      "competitor": "BargainMart",
+      "price": 38.91,
+      "currency": "USD",
+      "our_price": 44.99,
+      "price_vs_ours_pct": -13.51,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://bargainmart.example.com/p/accs-002"
+    },
+    {
+      "product_id": "ACCS-002",
+      "competitor": "PrimeGoods",
+      "price": 49.35,
+      "currency": "USD",
+      "our_price": 44.99,
+      "price_vs_ours_pct": 9.69,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://primegoods.example.com/p/accs-002"
+    },
+    {
+      "product_id": "ACCS-002",
+      "competitor": "LuxeShop",
+      "price": 56.51,
+      "currency": "USD",
+      "our_price": 44.99,
+      "price_vs_ours_pct": 25.61,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://luxeshop.example.com/p/accs-002"
+    },
+    {
+      "product_id": "ACCS-002",
+      "competitor": "QuickBuy",
+      "price": 45.56,
+      "currency": "USD",
+      "our_price": 44.99,
+      "price_vs_ours_pct": 1.27,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://quickbuy.example.com/p/accs-002"
+    },
+    {
+      "product_id": "ACCS-003",
+      "competitor": "BargainMart",
+      "price": 20.21,
+      "currency": "USD",
+      "our_price": 22.99,
+      "price_vs_ours_pct": -12.09,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://bargainmart.example.com/p/accs-003"
+    },
+    {
+      "product_id": "ACCS-003",
+      "competitor": "PrimeGoods",
+      "price": 25.05,
+      "currency": "USD",
+      "our_price": 22.99,
+      "price_vs_ours_pct": 8.96,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://primegoods.example.com/p/accs-003"
+    },
+    {
+      "product_id": "ACCS-003",
+      "competitor": "LuxeShop",
+      "price": 25.82,
+      "currency": "USD",
+      "our_price": 22.99,
+      "price_vs_ours_pct": 12.31,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://luxeshop.example.com/p/accs-003"
+    },
+    {
+      "product_id": "ACCS-003",
+      "competitor": "QuickBuy",
+      "price": 22.32,
+      "currency": "USD",
+      "our_price": 22.99,
+      "price_vs_ours_pct": -2.91,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://quickbuy.example.com/p/accs-003"
+    },
+    {
+      "product_id": "ACCS-004",
+      "competitor": "BargainMart",
+      "price": 32.13,
+      "currency": "USD",
+      "our_price": 34.99,
+      "price_vs_ours_pct": -8.17,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://bargainmart.example.com/p/accs-004"
+    },
+    {
+      "product_id": "ACCS-004",
+      "competitor": "PrimeGoods",
+      "price": 34.3,
+      "currency": "USD",
+      "our_price": 34.99,
+      "price_vs_ours_pct": -1.97,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://primegoods.example.com/p/accs-004"
+    },
+    {
+      "product_id": "ACCS-004",
+      "competitor": "LuxeShop",
+      "price": 38.86,
+      "currency": "USD",
+      "our_price": 34.99,
+      "price_vs_ours_pct": 11.06,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://luxeshop.example.com/p/accs-004"
+    },
+    {
+      "product_id": "ACCS-004",
+      "competitor": "QuickBuy",
+      "price": 27.79,
+      "currency": "USD",
+      "our_price": 34.99,
+      "price_vs_ours_pct": -20.58,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://quickbuy.example.com/p/accs-004"
+    },
+    {
+      "product_id": "ACCS-005",
+      "competitor": "BargainMart",
+      "price": 12.16,
+      "currency": "USD",
+      "our_price": 14.99,
+      "price_vs_ours_pct": -18.88,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://bargainmart.example.com/p/accs-005"
+    },
+    {
+      "product_id": "ACCS-005",
+      "competitor": "LuxeShop",
+      "price": 18.99,
+      "currency": "USD",
+      "our_price": 14.99,
+      "price_vs_ours_pct": 26.68,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://luxeshop.example.com/p/accs-005"
+    },
+    {
+      "product_id": "ACCS-005",
+      "competitor": "QuickBuy",
+      "price": 16.06,
+      "currency": "USD",
+      "our_price": 14.99,
+      "price_vs_ours_pct": 7.14,
+      "scraped_at": "2026-03-31T02:43:27.593027+00:00",
+      "url": "https://quickbuy.example.com/p/accs-005"
+    }
+  ]
+}
